@@ -86,7 +86,8 @@
       },
       {
         "command": "signboard.cycleTheme",
-        "title": "Signboard: Switch Colour Theme",
+        "title": "%command.cycleTheme.title%",
+        "category": "Signboard",
         "icon": "$(symbol-color)"
       },
       {
@@ -153,7 +154,7 @@
     "update-version": "node scripts/update-version.js",
     "vscode:prepublish": "npm run check && npm test"
   },
-  "version": "1.10.5",
+  "version": "1.10.6",
   "icon": "icon.png",
   "repository": {
     "type": "git",

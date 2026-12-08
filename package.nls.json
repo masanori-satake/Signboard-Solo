@@ -9,6 +9,7 @@
 "view.name": "Signboard",
 "command.showLed.title": "Show LED board",
 "command.showFlap.title": "Show flap board",
+"command.cycleTheme.title": "Switch Colour Theme",
 "command.cycleMode.title": "Switch Board Style",
 "command.cycleModeFlap.title": "Switch to LED Board",
 "command.cycleModeLed.title": "Switch to Flap Board",
