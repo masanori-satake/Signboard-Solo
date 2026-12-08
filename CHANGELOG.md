@@ -3,6 +3,12 @@
 All notable changes to Signboard-Solo are documented here.
 変更内容はここに記録します。
 
+## [1.10.6] - 2026-12-08
+
+- Series-consistency cleanup (no behaviour change): removed the "Current version" / 「現在のバージョン」 lines from the README (both languages), matching the rest of the Solo/Duo/Jam series — the version badges at the top already carry the current version. The colour-theme command (`signboard.cycleTheme`), whose title was hard-coded in English, is now localised through `package.nls.json` / `package.nls.ja.json` like every other command, with "Signboard" declared as its category so the Command Palette still shows "Signboard: Switch Colour Theme" in English and 「Signboard: カラーテーマを切り替え」 in Japanese
+
+- シリーズ不統一の是正（挙動の変更なし）：README の「Current version」／「現在のバージョン」行を日英とも削除し、Solo/Duo/Jam シリーズの他本と揃えた。現在のバージョンは冒頭のバッヂで分かる。あわせて、英語固定だったカラーテーマ切替コマンド（`signboard.cycleTheme`）のタイトルを、他のコマンドと同様に `package.nls.json`／`package.nls.ja.json` でローカライズし、カテゴリに「Signboard」を宣言した。コマンドパレットでは英語で「Signboard: Switch Colour Theme」、日本語で「Signboard: カラーテーマを切り替え」と表示される
+
 ## [1.10.5] - 2026-11-22
 
 - Hardening pass (no behaviour or appearance change), from the 2026-11-22 security audit — three low-severity items: the manifest now declares Workspace Trust support explicitly (`capabilities.untrustedWorkspaces.supported: true`), matching what the extension actually does — it only displays open tabs' file names and modification times and never reads file contents or executes code; the LED settings (`ledPitch` / `ledHole` / `ledGlow`) are now validated and clamped to their schema ranges on the host side before being embedded into the webview's inline script, and the embedded JSON escapes `<` so a `</script>` sequence can never terminate the script element (the webview keeps its own second clamp, and regression tests cover both helpers); and the packaging tool `@vscode/vsce` is now pinned in `devDependencies` and resolved through the lockfile instead of being fetched unpinned via `npx` at release time (development-only change; the VSIX contents are unchanged)

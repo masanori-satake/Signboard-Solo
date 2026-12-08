@@ -9,6 +9,7 @@
 "view.name": "Signboard",
 "command.showLed.title": "LED表示に切り替え",
 "command.showFlap.title": "フラップ表示に切り替え",
+"command.cycleTheme.title": "カラーテーマを切り替え",
 "command.cycleMode.title": "盤面スタイルを切り替え",
 "command.cycleModeFlap.title": "LED ボードに切り替え",
 "command.cycleModeLed.title": "フラップボードに切り替え",
