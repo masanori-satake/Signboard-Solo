@@ -156,7 +156,7 @@
     "lint": "npm run check && npm run check-readme-anchors",
     "check-readme-anchors": "node scripts/check-readme-anchors.js"
   },
-  "version": "1.10.7",
+  "version": "1.10.8",
   "icon": "icon.png",
   "repository": {
     "type": "git",
