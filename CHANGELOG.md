@@ -3,6 +3,16 @@
 All notable changes to Signboard-Solo are documented here.
 変更内容はここに記録します。
 
+## [1.10.8] - 2026-12-08
+
+### English
+
+- Added screenshots of the split-flap and LED boards to the README.
+
+### 日本語
+
+- READMEに、ソラリー式盤面とLED盤面のスクリーンショットを追加しました。
+
 ## [1.10.7] - 2026-12-08
 
 ### English
