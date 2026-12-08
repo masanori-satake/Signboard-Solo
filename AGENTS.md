@@ -21,7 +21,7 @@ pre-commit フックおよび CI にてバージョン更新チェックが実�
 - `CHANGELOG.md` (`## [X.Y.Z]` 形式のヘッダー追加)
 
 ### 3. CHANGELOG.md の記述
-各版の項目は Solo シリーズ共通の型で、英語の箇条書きの後に日本語の要約を置いてください（`## [X.Y.Z] - YYYY-MM-DD` 見出し、Keep a Changelog 式）。
+CHANGELOG の新規エントリはシリーズ標準形（題名 `# Changelog`、`## [X.Y.Z] - YYYY-MM-DD` 見出しの下に `### English` → `### 日本語` の順）で書いてください。過去エントリは書き換えません。
 
 ## 🔒 設計原則（変更不可）
 
@@ -44,6 +44,7 @@ pre-commit フックおよび CI にてバージョン更新チェックが実�
 
 ```bash
 npm run check        # 全 JS の構文チェック
+npm run lint         # 構文チェック + README アンカー検査
 npm test             # node --test（model の単体テスト）
 npm run check-version
 npm run package      # VSIX 生成（check-version + vsce、prepublish で check/test 実行）
@@ -54,4 +55,4 @@ npm run update-version <X.Y.Z>
 
 - 言語はバニラ JavaScript（CommonJS）。ビルドなしで `src/extension.js` がそのまま動く。
 - `src/model.js` は `vscode` に依存させない（単体テスト可能に保つ）。表示側の小さな複製が `media/*.js` にある場合は、両方を揃えて直す。
-- README / CHANGELOG の体裁は Solo シリーズ共通の型に従う（英語→日本語）。
+- README / CHANGELOG の体裁は Solo シリーズ共通の型に従う（英語→日本語、CHANGELOG は題名 `# Changelog` で新規エントリは `### English` → `### 日本語`）。README を編集したら `npm run check-readme-anchors` が通ることを確認する。

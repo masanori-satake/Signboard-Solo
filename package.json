@@ -152,9 +152,11 @@
     "check-version": "node scripts/check-version.js",
     "check-version-bump": "node scripts/check-version.js --check-bump",
     "update-version": "node scripts/update-version.js",
-    "vscode:prepublish": "npm run check && npm test"
+    "vscode:prepublish": "npm run lint && npm test",
+    "lint": "npm run check && npm run check-readme-anchors",
+    "check-readme-anchors": "node scripts/check-readme-anchors.js"
   },
-  "version": "1.10.6",
+  "version": "1.10.7",
   "icon": "icon.png",
   "repository": {
     "type": "git",
