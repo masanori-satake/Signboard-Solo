@@ -3,6 +3,34 @@
 All notable changes to Signboard-Solo are documented here.
 変更内容はここに記録します。
 
+## [1.10.7] - 2026-12-08
+
+### English
+
+- Series-consistency cleanup (no behaviour change): added the
+  series-standard README anchor check
+  (`scripts/check-readme-anchors.js`, same as the other Solo/Duo/Jam
+  extensions) and wired it into a new `lint` script (syntax check +
+  anchor check), which `vscode:prepublish` now runs before the tests.
+  This changelog now uses the series-standard entry format — title
+  `# Changelog`, each release written as `### English` followed by
+  `### 日本語` — and the convention is recorded in AGENTS.md. Past
+  entries are unchanged. (`engines.vscode` `^1.90.0`, the Workspace
+  Trust declaration, and the 512px icon already matched the series
+  standard.)
+
+### 日本語
+
+- シリーズ不統一の是正（挙動の変更なし）：シリーズ標準の README
+  アンカー検査（`scripts/check-readme-anchors.js`、他本と同内容）を
+  追加し、新設した `lint` スクリプト（構文チェック＋アンカー検査）に
+  配線しました。`vscode:prepublish` でもテスト前に実行されます。
+  本 CHANGELOG の新規エントリ形式もシリーズ標準形（題名
+  `# Changelog`、各版の項目は `### English` → `### 日本語` の順）に
+  揃え、規約を AGENTS.md に明記しました。過去エントリは変更して
+  いません。（`engines.vscode` `^1.90.0`、Workspace Trust 宣言、
+  512px アイコンは既に標準どおりでした。）
+
 ## [1.10.6] - 2026-12-08
 
 - Series-consistency cleanup (no behaviour change): removed the "Current version" / 「現在のバージョン」 lines from the README (both languages), matching the rest of the Solo/Duo/Jam series — the version badges at the top already carry the current version. The colour-theme command (`signboard.cycleTheme`), whose title was hard-coded in English, is now localised through `package.nls.json` / `package.nls.ja.json` like every other command, with "Signboard" declared as its category so the Command Palette still shows "Signboard: Switch Colour Theme" in English and 「Signboard: カラーテーマを切り替え」 in Japanese
